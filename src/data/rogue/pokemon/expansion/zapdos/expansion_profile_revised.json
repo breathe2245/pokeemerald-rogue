@@ -14,7 +14,8 @@
   },
   "TutorMoves": [
     "MOVE_AIR_SLASH",
-    "MOVE_EXTRASENSORY"
+    "MOVE_EXTRASENSORY",
+    "MOVE_AEROBLAST"
   ],
   "CompetitiveSets": [
     {
