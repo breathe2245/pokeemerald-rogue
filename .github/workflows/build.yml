@@ -7,12 +7,14 @@ on:
       - vanilla-dev
       - expansion
       - expansion-dev
+      - please-work
   pull_request:
     branches:
       - vanilla
       - vanilla-dev
       - expansion
       - expansion-dev
+      - please-work
 
 jobs:
   build:
